@@ -86,7 +86,9 @@ footer, and names it in an `hreflang` link.
   for a phone's home screen, and `share.jpg`, the picture a shared link
   shows.
 - `photos/` holds each photo as WebP at two widths, the larger and a
-  `-small` copy at half its width, without their metadata. A photo shows
+  `-small` copy at half its width, without their metadata.
+  `coach-763-sunset.jpeg` is the picture the wide sunset photo is made
+  from, and no page shows it. A photo shows
   whole, except a tall one beside words, cut to 4:3 from its foot, or from
   its middle where the coach stands there.
 
