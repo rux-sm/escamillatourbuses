@@ -6,7 +6,7 @@ The one instruction file for this repository; `CLAUDE.md` imports it.
 ## What this repository is
 
 **Public, and the whole of Escamilla Tour Buses' website.** GitHub Pages
-serves this tree, less its tools, at rux-sm.github.io/escamillatourbuses/, and
+serves this tree, less its tools, at ruxio.net/escamillatourbuses/, and
 at escamillatourbuses.com once the domain moves. **A push to `main`
 publishes**, after CI runs the check. There is no release and no build step.
 

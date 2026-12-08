@@ -1,7 +1,7 @@
 # Escamilla Tour Buses
 
 The company's public website, in English and Spanish, served by GitHub Pages
-at **rux-sm.github.io/escamillatourbuses/** as a preview beside the company's
+at **ruxio.net/escamillatourbuses/** as a preview beside the company's
 current site. `docs/plans/company-website.md` in rux-sm.github.io is how it
 takes escamillatourbuses.com once the manager approves it. `AGENTS.md` is the
 rules.
